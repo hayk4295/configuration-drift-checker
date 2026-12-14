@@ -1,0 +1,10 @@
+[app]
+replicas = 2
+queue = ["primary", "fallback"]
+
+[http]
+timeout_seconds = 20
+tls = true
+
+[runtime]
+generated_at = "before"

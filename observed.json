@@ -1,0 +1,5 @@
+{
+  "app": {"replicas": 2, "queue": ["primary", "fallback"], "canary": true},
+  "http": {"timeout_seconds": 5, "tls": true},
+  "runtime": {"generated_at": "after"}
+}
